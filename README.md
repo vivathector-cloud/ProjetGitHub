@@ -2,7 +2,7 @@
 
 
 
-\##introduction
+\##Contexte
 
 Projet réalisé pour manipuler GitHub et Git et enregistrer l historique d'un petit programme
 
@@ -18,7 +18,7 @@ Programmer un carnet de personnes sur Java
 
 
 
-\##Utilité du projet
+\##Fonctionnalités réalisées
 
 Creation de personnes avec prenom et age
 
