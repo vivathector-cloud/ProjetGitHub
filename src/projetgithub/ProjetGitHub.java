@@ -14,7 +14,8 @@ public class ProjetGitHub {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        System.out.println("Demarrage du projet");
+        Personne p = new Personne("Hector", 19);
+        System.out.println(p.presenter());
     }
     
 }
