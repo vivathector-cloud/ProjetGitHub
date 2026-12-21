@@ -26,13 +26,17 @@ enregistrement dans une liste de ces personnes
 
 recherche d'une personne par son nom
 
+affichage de toutes les personnes
 
 
-\##Application utilisées
 
-Java dans NetBeans
+\##Technologies utilisées
+
+Java (JDK 26)
 
 Git et GitHub
+
+Apache NetBeans 31
 
 
 
